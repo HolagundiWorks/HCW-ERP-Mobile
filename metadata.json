@@ -1,0 +1,6 @@
+{
+  "name": "DoliERP Wholesale",
+  "description": "Dolibarr-inspired Indian wholesale ERP with embedded LAN server, offline-first sync, real-time inventory updates, and simplified GST accounting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
